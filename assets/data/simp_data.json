@@ -1,0 +1,90 @@
+{
+    "app": {
+        "name": "MiniTwitter",
+        "version": "1.0.0"
+    },
+    "usuarios": [
+        {
+            "id": 1,
+            "username": "juan.perez",
+            "nombre": "Juan Pérez",
+            "contrasena": "123456",
+            "avatar": "https://via.placeholder.com/150",
+            "bio": "Soy un desarrollador de software",
+            "seguidores": [100],
+            "siguiendo": [102],
+            "tweets": [101,102]
+        },
+        {
+            "id": 2,
+            "username": "ana.gomez",
+            "nombre": "Ana Gómez",
+            "contrasena": "123456",
+            "avatar": "https://via.placeholder.com/150",
+            "bio": "Soy una desarrolladora de software",
+            "seguidores": [1],
+            "siguiendo": [2],
+            "tweets": [103]
+        }
+    ],
+    "tweets": [
+        {
+            "id": 101,
+            "useriio_id": 1,
+            "contenido": "Hola, mundo!",
+            "fecha": "2026-04-06-T08:44:20",
+            "likes": [2],
+            "retweets": [],
+            "comentarios": [1001]
+        },
+        {
+            "id": 102,
+            "useriio_id": 2,
+            "contenido": "Bienvenido a MiniTwitter!",
+            "fecha": "2026-03-01-T08:44:20",
+            "likes": [1],
+            "retweets": [],
+            "comentarios": [1002]
+        },
+        {
+            "id": 103,
+            "useriio_id": 1,
+            "contenido": "Este es un tweet de prueba",
+            "fecha": "2026-04-06-T08:44:20",
+            "likes": [1],
+            "retweets": [],
+            "comentarios": [1003]
+        }
+    ],
+    "comentarios": [
+        {
+            "id": 1001,
+            "tweet_id": 101,
+            "user_id": 2,
+            "contenido": "Hola, mundo!",
+            "fecha": "2026-04-06-T08:44:20"
+        }
+    ],
+    "tendencias": [
+        {
+            "id": 1,
+            "hashtag": "#MiniTwitter",
+            "cantidad": 100
+        },
+        {
+            "id": 2,
+            "hashtag": "#Flutter",
+            "cantidad": 100
+        }
+    ],
+    "mensajes": [
+        {
+            "id": 1,
+            "de": 1,
+            "para": 3,
+            "contenido": "hola, joel",
+            "fecha": "2026-04-06-T08:44:20",
+            "leido": true
+        }
+    ]
+}
